@@ -1,0 +1,22 @@
+# Compiled binaries
+NanoChessTurbo
+NanoChessTurbo.exe
+*.o
+*.out
+
+# Build directories
+build/
+bin/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
